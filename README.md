@@ -1,7 +1,7 @@
 # Solvora — Modern Housing & Design Website
 
 <p align="center">
-  <img src="assets/house.jpg" alt="Solvora Website Preview" width="100%">
+  <img src="assets/Screenshot 2026-12-05 224718.png" alt="Solvora Website Preview" width="100%">
 </p>
 
 <h3 align="center">Designed for a Brighter Future.</h3>
